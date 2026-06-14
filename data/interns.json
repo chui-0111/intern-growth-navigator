@@ -1,0 +1,22 @@
+[
+  {"id":"INT001","name":"陈安然","department":"研发部","role":"软件开发实习生","mentor":"王敏导师","stage":"30-day","start_date":"2026-05-20"},
+  {"id":"INT002","name":"李明宇","department":"研发部","role":"数据分析实习生","mentor":"王敏导师","stage":"60-day","start_date":"2026-04-18"},
+  {"id":"INT003","name":"周欣怡","department":"研发部","role":"测试工程实习生","mentor":"刘洋导师","stage":"30-day","start_date":"2026-05-27"},
+  {"id":"INT004","name":"吴浩然","department":"研发部","role":"软件开发实习生","mentor":"刘洋导师","stage":"90-day","start_date":"2026-03-12"},
+  {"id":"INT005","name":"赵雨桐","department":"研发部","role":"数据分析实习生","mentor":"王敏导师","stage":"60-day","start_date":"2026-04-22"},
+  {"id":"INT006","name":"孙嘉诚","department":"研发部","role":"测试工程实习生","mentor":"刘洋导师","stage":"30-day","start_date":"2026-05-25"},
+  {"id":"INT007","name":"何思琪","department":"研发部","role":"软件开发实习生","mentor":"王敏导师","stage":"90-day","start_date":"2026-03-10"},
+  {"id":"INT008","name":"林子轩","department":"产品部","role":"产品经理实习生","mentor":"陈静导师","stage":"30-day","start_date":"2026-05-23"},
+  {"id":"INT009","name":"郭若涵","department":"产品部","role":"用户研究实习生","mentor":"陈静导师","stage":"60-day","start_date":"2026-04-17"},
+  {"id":"INT010","name":"马俊杰","department":"产品部","role":"产品数据实习生","mentor":"张伟导师","stage":"90-day","start_date":"2026-03-08"},
+  {"id":"INT011","name":"蒋依诺","department":"产品部","role":"产品经理实习生","mentor":"张伟导师","stage":"30-day","start_date":"2026-05-29"},
+  {"id":"INT012","name":"郑凯文","department":"产品部","role":"用户研究实习生","mentor":"陈静导师","stage":"60-day","start_date":"2026-04-15"},
+  {"id":"INT013","name":"许梦瑶","department":"产品部","role":"产品数据实习生","mentor":"张伟导师","stage":"90-day","start_date":"2026-03-14"},
+  {"id":"INT014","name":"冯博文","department":"产品部","role":"产品经理实习生","mentor":"陈静导师","stage":"30-day","start_date":"2026-05-21"},
+  {"id":"INT015","name":"唐可欣","department":"销售部","role":"商务拓展实习生","mentor":"杨帆导师","stage":"30-day","start_date":"2026-05-24"},
+  {"id":"INT016","name":"韩一鸣","department":"销售部","role":"销售运营实习生","mentor":"杨帆导师","stage":"60-day","start_date":"2026-04-16"},
+  {"id":"INT017","name":"宋婉清","department":"销售部","role":"客户管理实习生","mentor":"高远导师","stage":"90-day","start_date":"2026-03-09"},
+  {"id":"INT018","name":"邓皓轩","department":"销售部","role":"商务拓展实习生","mentor":"高远导师","stage":"30-day","start_date":"2026-05-28"},
+  {"id":"INT019","name":"谢语彤","department":"销售部","role":"销售运营实习生","mentor":"杨帆导师","stage":"60-day","start_date":"2026-04-20"},
+  {"id":"INT020","name":"曹睿哲","department":"销售部","role":"客户管理实习生","mentor":"高远导师","stage":"90-day","start_date":"2026-03-11"}
+]

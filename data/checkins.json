@@ -1,0 +1,22 @@
+[
+  {"intern_id":"INT001","sentiment":"positive","repeated_questions":1,"mentor_feedback_delay_days":1,"recent_questions":["代码提交前应该检查什么？"]},
+  {"intern_id":"INT002","sentiment":"neutral","repeated_questions":3,"mentor_feedback_delay_days":3,"recent_questions":["应该使用哪份数据？","如何验证分析结果？"]},
+  {"intern_id":"INT003","sentiment":"positive","repeated_questions":0,"mentor_feedback_delay_days":1,"recent_questions":["回归测试应该包含什么？"]},
+  {"intern_id":"INT004","sentiment":"positive","repeated_questions":0,"mentor_feedback_delay_days":0,"recent_questions":["我可以主持下次代码评审吗？"]},
+  {"intern_id":"INT005","sentiment":"negative","repeated_questions":4,"mentor_feedback_delay_days":5,"recent_questions":["应该使用哪份数据？","如何验证分析结果？"]},
+  {"intern_id":"INT006","sentiment":"negative","repeated_questions":5,"mentor_feedback_delay_days":6,"recent_questions":["如何访问测试环境？","我接下来应该做什么？"]},
+  {"intern_id":"INT007","sentiment":"positive","repeated_questions":0,"mentor_feedback_delay_days":1,"recent_questions":["如何整理技术方案文档？"]},
+  {"intern_id":"INT008","sentiment":"neutral","repeated_questions":2,"mentor_feedback_delay_days":2,"recent_questions":["如何确定需求优先级？"]},
+  {"intern_id":"INT009","sentiment":"positive","repeated_questions":1,"mentor_feedback_delay_days":1,"recent_questions":["应该访谈多少位用户？"]},
+  {"intern_id":"INT010","sentiment":"positive","repeated_questions":1,"mentor_feedback_delay_days":2,"recent_questions":["哪个指标最能反映用户激活？"]},
+  {"intern_id":"INT011","sentiment":"negative","repeated_questions":4,"mentor_feedback_delay_days":4,"recent_questions":["我接下来应该做什么？","如何确定需求优先级？"]},
+  {"intern_id":"INT012","sentiment":"positive","repeated_questions":0,"mentor_feedback_delay_days":1,"recent_questions":["我可以汇报用户研究结论吗？"]},
+  {"intern_id":"INT013","sentiment":"positive","repeated_questions":0,"mentor_feedback_delay_days":1,"recent_questions":["如何讲清楚数据看板？"]},
+  {"intern_id":"INT014","sentiment":"neutral","repeated_questions":2,"mentor_feedback_delay_days":2,"recent_questions":["这项任务的完成标准是什么？"]},
+  {"intern_id":"INT015","sentiment":"neutral","repeated_questions":3,"mentor_feedback_delay_days":3,"recent_questions":["如何准备客户沟通？","销售话术库在哪里？"]},
+  {"intern_id":"INT016","sentiment":"positive","repeated_questions":1,"mentor_feedback_delay_days":1,"recent_questions":["如何清洗客户管理系统数据？"]},
+  {"intern_id":"INT017","sentiment":"positive","repeated_questions":0,"mentor_feedback_delay_days":1,"recent_questions":["我可以负责下次客户复盘吗？"]},
+  {"intern_id":"INT018","sentiment":"negative","repeated_questions":5,"mentor_feedback_delay_days":6,"recent_questions":["销售话术库在哪里？","我接下来应该做什么？"]},
+  {"intern_id":"INT019","sentiment":"neutral","repeated_questions":2,"mentor_feedback_delay_days":3,"recent_questions":["如何清洗客户管理系统数据？"]},
+  {"intern_id":"INT020","sentiment":"positive","repeated_questions":1,"mentor_feedback_delay_days":1,"recent_questions":["如何总结客户风险？"]}
+]

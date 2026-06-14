@@ -1,0 +1,12 @@
+[
+  {"intern_id":"INT001","assigned":10,"completed":8},{"intern_id":"INT002","assigned":14,"completed":9},
+  {"intern_id":"INT003","assigned":9,"completed":8},{"intern_id":"INT004","assigned":18,"completed":17},
+  {"intern_id":"INT005","assigned":15,"completed":7},{"intern_id":"INT006","assigned":8,"completed":3},
+  {"intern_id":"INT007","assigned":20,"completed":19},{"intern_id":"INT008","assigned":10,"completed":7},
+  {"intern_id":"INT009","assigned":14,"completed":12},{"intern_id":"INT010","assigned":19,"completed":16},
+  {"intern_id":"INT011","assigned":8,"completed":4},{"intern_id":"INT012","assigned":15,"completed":14},
+  {"intern_id":"INT013","assigned":20,"completed":18},{"intern_id":"INT014","assigned":9,"completed":7},
+  {"intern_id":"INT015","assigned":10,"completed":6},{"intern_id":"INT016","assigned":15,"completed":13},
+  {"intern_id":"INT017","assigned":20,"completed":19},{"intern_id":"INT018","assigned":8,"completed":3},
+  {"intern_id":"INT019","assigned":14,"completed":10},{"intern_id":"INT020","assigned":19,"completed":17}
+]
